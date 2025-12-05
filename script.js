@@ -19,14 +19,19 @@ for (let i = 0; i <= 50000000; i++) {
     else if ( i === 5122025) {
         console.log("turning point");
     }
-    
+    //se il numero finisce con 89 devi scrivere best of all sia awsome  
+     if ( i.toString().endsWith("89")) { // converto in stringa per usare endswith
+        console.log("best of all");
+    }
+    // se inizia con 1609 devi scrivere not bad at all 
+    if ( i.toString().startsWith ("1609")) {
+        console.log("not bad at all");
+    }
    
 
 }
 
-let numberstart = 89;
-let numberfinish = 1609;
 
 
-//se il numero finisce con 89 devi scrivere best of all sia awsome    
-// se inizia con 1609 devi scrivere not bad at all 
+
+  
